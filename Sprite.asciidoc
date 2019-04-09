@@ -1,4 +1,5 @@
-Sprite Rules
+Sprite Rules 
+
 ------------------------------------------
 -tiles will be made on a 16 by 16 grid 
  +https://www.piskelapp.com/
@@ -9,3 +10,10 @@ Sprite Rules
 -enemies confined to 48 by 48 grid
 -bosses confined to ? by ? grid
 -------------------------------------------
+Wanted Tiles (check off tiles completed)
+-stone 1 (smooth)
+-stone 2 (rough)
+-grass
+-dirt 1 (light)
+-dirt 2 (darker)
+-path (left, right, corner)

@@ -1,6 +1,8 @@
 Sprite Rules 
-save all sprites as .png files
+
+
 ------------------------------------------
+save all sprites as .png files
 -tiles will be made on a 16 by 16 grid 
  +https://www.piskelapp.com/
 -character sprites will be confined to a 16 by 48 grid height wise

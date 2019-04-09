@@ -1,0 +1,11 @@
+Sprite Rules
+------------------------------------------
+-tiles will be made on a 16 by 16 grid 
+ +https://www.piskelapp.com/
+-character sprites will be confined to a 16 by 48 grid height wise
+ +not all pixels have to be used, characters can be proportioned differently
+-all items will be confined to a 16 by 16 grid
+ +not all pixels have to be used, especially for non-square objects
+-enemies confined to 48 by 48 grid
+-bosses confined to ? by ? grid
+-------------------------------------------

@@ -17,3 +17,7 @@ Wanted Tiles (check off tiles completed)
 -dirt 1 (light)
 -dirt 2 (darker)
 -path (left, right, corner)
+-main character
+-slime (green)
+-slime (red)
+-slime (yellow)
